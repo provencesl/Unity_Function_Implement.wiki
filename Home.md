@@ -8,3 +8,4 @@
 * [Unity HTTP弱联网](https://blog.csdn.net/qq_37551067/article/details/78243257)
 * AssetBundler加载
 * AudioManager音效管理器
+* EffectManager特效管理器
