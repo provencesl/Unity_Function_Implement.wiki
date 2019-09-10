@@ -9,3 +9,4 @@
 * AssetBundler加载
 * AudioManager音效管理器
 * EffectManager特效管理器
+* FSM有限状态机和动画控制器
