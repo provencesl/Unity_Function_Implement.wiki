@@ -14,4 +14,7 @@
 * EffectManager特效管理器
 * FSM有限状态机和动画控制器
 
+通用任务系统
+
+
 ACT游戏设计[ACT Game](https://github.com/MrZhiFu/CornerAngleWarrior)
