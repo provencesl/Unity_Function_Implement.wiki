@@ -20,3 +20,6 @@
 ACT游戏设计[ACT Game](https://github.com/MrZhiFu/CornerAngleWarrior)
 
 XYGame  [XYGame](https://gitee.com/dreamyouxi/XYGame)
+
+[模拟生存游戏](https://coding.net/u/huiseguiji/p/survival-game-demo/git)
+
